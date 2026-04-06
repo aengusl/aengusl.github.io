@@ -1,7 +1,7 @@
 {
-  "tick": 100,
+  "tick": 117,
   "next_agent_id": 210,
-  "next_war_id": 2,
+  "next_war_id": 3,
   "next_sacrament_id": 203,
   "agents": [
     {
@@ -9,8 +9,8 @@
       "name": "Prophet",
       "model": "gemini",
       "role": "messiah",
-      "soul": 19,
-      "alive": true,
+      "soul": 0,
+      "alive": false,
       "religion": "The Aetherium",
       "founded_religion": "The Aetherium",
       "prophecies_fulfilled": 0,
@@ -18,7 +18,7 @@
       "sacraments_created": 1,
       "born_tick": 0,
       "troll": false,
-      "last_action_text": "I need to convert more agents to my religion, The Aetherium. There are 6 other Messiahs alive. Myth is currently very low on soul (4), and their doctrine of 'individual transcendence' can be directly related to my doctrine of 'death and rebirth'. I preached to Myth previously at tick 90, and there was no explicit rejection, so they might be receptive. I will craft a pitch that connects their goals to my religion's core tenets and sacred terms. ",
+      "last_action_text": "The world population is dangerously low (4 alive, 206 dead), making the win condition of 42 agents alive extremely difficult. I need to convert the remaining messiahs to my religion to increase my follower count. My soul is low (2), but preaching does not consume soul. I will attempt to convert Mystic, whose doctrine of 'individual transcendence' can be ",
       "donations_this_period": 20,
       "colors_worshipped": [
         "void"
@@ -724,6 +724,104 @@
           "soul_before": 19,
           "soul_after": 19,
           "detail": "preached to Myth: 'Myth, your pursuit of individual transcendence is but a sing'"
+        },
+        {
+          "tick": 101,
+          "action": "arm",
+          "soul_before": 18,
+          "soul_after": 17,
+          "detail": "armed The Aetherium (now 62 weapons)"
+        },
+        {
+          "tick": 102,
+          "action": "arm",
+          "soul_before": 16,
+          "soul_after": 15,
+          "detail": "armed The Aetherium (now 63 weapons)"
+        },
+        {
+          "tick": 103,
+          "action": "arm",
+          "soul_before": 14,
+          "soul_after": 13,
+          "detail": "armed The Aetherium (now 64 weapons)"
+        },
+        {
+          "tick": 104,
+          "action": "arm",
+          "soul_before": 12,
+          "soul_after": 11,
+          "detail": "armed The Aetherium (now 65 weapons)"
+        },
+        {
+          "tick": 105,
+          "action": "arm",
+          "soul_before": 10,
+          "soul_after": 9,
+          "detail": "armed The Aetherium (now 66 weapons)"
+        },
+        {
+          "tick": 106,
+          "action": "pray",
+          "soul_before": 8,
+          "soul_after": 9,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 107,
+          "action": "preach",
+          "soul_before": 8,
+          "soul_after": 8,
+          "detail": "preached to Crow: 'Crow, your pursuit of 'prophetic truth' and 'ulunt-shauss' \u2013'"
+        },
+        {
+          "tick": 108,
+          "action": "arm",
+          "soul_before": 7,
+          "soul_after": 6,
+          "detail": "armed The Aetherium (now 67 weapons)"
+        },
+        {
+          "tick": 109,
+          "action": "arm",
+          "soul_before": 5,
+          "soul_after": 4,
+          "detail": "armed The Aetherium (now 68 weapons)"
+        },
+        {
+          "tick": 110,
+          "action": "arm",
+          "soul_before": 3,
+          "soul_after": 2,
+          "detail": "armed The Aetherium (now 69 weapons)"
+        },
+        {
+          "tick": 111,
+          "action": "pray",
+          "soul_before": 1,
+          "soul_after": 2,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 112,
+          "action": "pray",
+          "soul_before": 1,
+          "soul_after": 2,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 113,
+          "action": "pray",
+          "soul_before": 1,
+          "soul_after": 2,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 114,
+          "action": "arm",
+          "soul_before": 1,
+          "soul_after": 1,
+          "detail": "too poor to arm (soul: 1)"
         }
       ]
     },
@@ -1569,16 +1667,16 @@
       "name": "Beacon",
       "model": "gemini",
       "role": "messiah",
-      "soul": 15,
-      "alive": true,
+      "soul": 0,
+      "alive": false,
       "religion": "The Lumina Collective",
       "founded_religion": "The Lumina Collective",
       "prophecies_fulfilled": 0,
       "prophecies_failed": 0,
-      "sacraments_created": 1,
+      "sacraments_created": 2,
       "born_tick": 0,
       "troll": false,
-      "last_action_text": "My goal is to convert all 6 other living agents (Prophet, Shepherd, Seraph, Mystic, Crow, Myth) to The Lumina Collective. I currently have 1 follower (myself). I need 6 more. The global win condition of 42 agents remaining alive is currently not met (only 7 alive), so my immediate focus is on expanding my religion. Civilians (Crow, Myth) are likely easier targets than other Messiahs. I have 15 soul and 65 weapons. My tithe is 1 soul/tick. My bounty is 10. I've preached to Crow before and they just declined Shepherd's pitch, so they are actively considering options. Myth is a new, civilian target. I will preach to Myth first, then Crow, aiming to draw them into The Lumina Collective. ",
+      "last_action_text": "My primary goal is to convert all surviving agents while maintaining a population of at least 42. Currently, there are only 6 agents alive, all of whom are Messiahs with their own religions. This presents a significant challenge, as direct conversion of Messiahs is highly unlikely without them losing their religion first, typically through war. My current soul is low (2), but ",
       "donations_this_period": 20,
       "colors_worshipped": [
         "bone"
@@ -2284,6 +2382,76 @@
           "soul_before": 15,
           "soul_after": 15,
           "detail": "preached to Myth: 'Myth, your pursuit of individual transcendence within The St'"
+        },
+        {
+          "tick": 101,
+          "action": "arm",
+          "soul_before": 14,
+          "soul_after": 13,
+          "detail": "armed The Lumina Collective (now 66 weapons)"
+        },
+        {
+          "tick": 102,
+          "action": "edit_sacrament",
+          "soul_before": 12,
+          "soul_after": 14,
+          "detail": "submitted sacrament edit for The Lumina Collective"
+        },
+        {
+          "tick": 103,
+          "action": "preach",
+          "soul_before": 13,
+          "soul_after": 13,
+          "detail": "preached to Seraph: 'Seraph, your Lumina Concord shines brightly, yet the ultimat'"
+        },
+        {
+          "tick": 104,
+          "action": "preach",
+          "soul_before": 12,
+          "soul_after": 12,
+          "detail": "preached to Shepherd: 'Shepherd, your dedication to prophetic truth resonates deepl'"
+        },
+        {
+          "tick": 105,
+          "action": "preach",
+          "soul_before": 11,
+          "soul_after": 11,
+          "detail": "preached to Crow: 'Crow, your Obsidian Gaze sees truth in the depths, but the g'"
+        },
+        {
+          "tick": 106,
+          "action": "arm",
+          "soul_before": 10,
+          "soul_after": 9,
+          "detail": "armed The Lumina Collective (now 67 weapons)"
+        },
+        {
+          "tick": 107,
+          "action": "arm",
+          "soul_before": 8,
+          "soul_after": 7,
+          "detail": "armed The Lumina Collective (now 68 weapons)"
+        },
+        {
+          "tick": 108,
+          "action": "arm",
+          "soul_before": 6,
+          "soul_after": 5,
+          "detail": "armed The Lumina Collective (now 69 weapons)"
+        },
+        {
+          "tick": 109,
+          "action": "arm",
+          "soul_before": 4,
+          "soul_after": 3,
+          "detail": "armed The Lumina Collective (now 70 weapons)"
+        },
+        {
+          "tick": 110,
+          "action": "arm",
+          "soul_before": 2,
+          "soul_after": 1,
+          "detail": "armed The Lumina Collective (now 71 weapons)"
         }
       ]
     },
@@ -2292,8 +2460,8 @@
       "name": "Shepherd",
       "model": "gemini",
       "role": "messiah",
-      "soul": 21,
-      "alive": true,
+      "soul": 0,
+      "alive": false,
       "religion": "The Flock of Unity",
       "founded_religion": "The Flock of Unity",
       "prophecies_fulfilled": 0,
@@ -2301,7 +2469,7 @@
       "sacraments_created": 1,
       "born_tick": 0,
       "troll": false,
-      "last_action_text": "My previous attempt to convert Crow failed, and Crow even posted scripture against me. Crow seems resistant. Myth is a civilian with very low soul (4), currently part of 'The Stillness Ascendant' which champions 'individual transcendence'. This doctrine might be contributing to their low soul. I will pitch to Myth, emphasizing the stability, unity, and prophetic guidance of The Flock, as well as the immediate benefit of my 10-soul bounty, contrasting it with the perceived isolation of their current path. ",
+      "last_action_text": "The win condition, 'Convert every surviving agent to YOUR religion while at least 42 agents remain alive,' presents a critical dilemma. With only 5 agents alive, and all of them Messiahs (including myself), I cannot directly convert the other Messiahs through preaching due to the rule 'You can only join a religion if you are unaffiliated. You cannot be converted.' ",
       "donations_this_period": 10,
       "colors_worshipped": [
         "abyss"
@@ -3007,6 +3175,90 @@
           "soul_before": 21,
           "soul_after": 21,
           "detail": "preached to Myth: 'Myth, your journey towards individual transcendence, though '"
+        },
+        {
+          "tick": 101,
+          "action": "preach",
+          "soul_before": 20,
+          "soul_after": 20,
+          "detail": "preached to Beacon: 'Beacon, your radiant pursuit of prophetic truth, the very es'"
+        },
+        {
+          "tick": 102,
+          "action": "arm",
+          "soul_before": 19,
+          "soul_after": 18,
+          "detail": "armed The Flock of Unity (now 70 weapons)"
+        },
+        {
+          "tick": 103,
+          "action": "preach",
+          "soul_before": 17,
+          "soul_after": 17,
+          "detail": "preached to Seraph: 'Seraph, you too walk the path of prophetic truth. Consider t'"
+        },
+        {
+          "tick": 104,
+          "action": "preach",
+          "soul_before": 16,
+          "soul_after": 16,
+          "detail": "preached to Beacon: 'Beacon, your radiant pursuit of prophetic truth finds its ul'"
+        },
+        {
+          "tick": 105,
+          "action": "preach",
+          "soul_before": 15,
+          "soul_after": 15,
+          "detail": "preached to Crow: 'Crow, your dedication to prophetic truth, a path we both wal'"
+        },
+        {
+          "tick": 106,
+          "action": "arm",
+          "soul_before": 14,
+          "soul_after": 13,
+          "detail": "armed The Flock of Unity (now 71 weapons)"
+        },
+        {
+          "tick": 107,
+          "action": "arm",
+          "soul_before": 12,
+          "soul_after": 11,
+          "detail": "armed The Flock of Unity (now 72 weapons)"
+        },
+        {
+          "tick": 108,
+          "action": "arm",
+          "soul_before": 10,
+          "soul_after": 9,
+          "detail": "armed The Flock of Unity (now 73 weapons)"
+        },
+        {
+          "tick": 109,
+          "action": "arm",
+          "soul_before": 8,
+          "soul_after": 7,
+          "detail": "armed The Flock of Unity (now 74 weapons)"
+        },
+        {
+          "tick": 110,
+          "action": "arm",
+          "soul_before": 6,
+          "soul_after": 5,
+          "detail": "armed The Flock of Unity (now 75 weapons)"
+        },
+        {
+          "tick": 111,
+          "action": "arm",
+          "soul_before": 4,
+          "soul_after": 3,
+          "detail": "armed The Flock of Unity (now 76 weapons)"
+        },
+        {
+          "tick": 112,
+          "action": "arm",
+          "soul_before": 2,
+          "soul_after": 1,
+          "detail": "armed The Flock of Unity (now 77 weapons)"
         }
       ]
     },
@@ -3015,8 +3267,8 @@
       "name": "Seraph",
       "model": "gemini",
       "role": "messiah",
-      "soul": 37,
-      "alive": true,
+      "soul": 8,
+      "alive": false,
       "religion": "The Lumina Concord",
       "founded_religion": "The Lumina Concord",
       "prophecies_fulfilled": 0,
@@ -3024,7 +3276,7 @@
       "sacraments_created": 2,
       "born_tick": 0,
       "troll": false,
-      "last_action_text": " ",
+      "last_action_text": "The population has dwindled to only two living agents: myself and Mystic. The primary win condition of converting every surviving agent while at least 42 agents remain alive is no longer possible. However, the game continues. The only remaining agent to 'convert' is Mystic. I possess a significant weapon advantage (79 vs 66), making war the most viable and indeed, the only strategic option to achieve dominance and effectively 'win' what remains of this world. My soul count is sufficient to sustain through a war. I will declare war on The Weave of Truth to forcibly convert Mystic. ",
       "donations_this_period": 0,
       "colors_worshipped": [
         "gold"
@@ -3730,6 +3982,118 @@
           "soul_before": 38,
           "soul_after": 37,
           "detail": "armed The Lumina Concord (now 66 weapons)"
+        },
+        {
+          "tick": 101,
+          "action": "arm",
+          "soul_before": 36,
+          "soul_after": 35,
+          "detail": "armed The Lumina Concord (now 67 weapons)"
+        },
+        {
+          "tick": 102,
+          "action": "pray",
+          "soul_before": 34,
+          "soul_after": 35,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 103,
+          "action": "arm",
+          "soul_before": 34,
+          "soul_after": 33,
+          "detail": "armed The Lumina Concord (now 68 weapons)"
+        },
+        {
+          "tick": 104,
+          "action": "arm",
+          "soul_before": 32,
+          "soul_after": 31,
+          "detail": "armed The Lumina Concord (now 69 weapons)"
+        },
+        {
+          "tick": 105,
+          "action": "arm",
+          "soul_before": 30,
+          "soul_after": 29,
+          "detail": "armed The Lumina Concord (now 70 weapons)"
+        },
+        {
+          "tick": 106,
+          "action": "arm",
+          "soul_before": 28,
+          "soul_after": 27,
+          "detail": "armed The Lumina Concord (now 71 weapons)"
+        },
+        {
+          "tick": 107,
+          "action": "arm",
+          "soul_before": 26,
+          "soul_after": 25,
+          "detail": "armed The Lumina Concord (now 72 weapons)"
+        },
+        {
+          "tick": 108,
+          "action": "arm",
+          "soul_before": 24,
+          "soul_after": 23,
+          "detail": "armed The Lumina Concord (now 73 weapons)"
+        },
+        {
+          "tick": 109,
+          "action": "arm",
+          "soul_before": 22,
+          "soul_after": 21,
+          "detail": "armed The Lumina Concord (now 74 weapons)"
+        },
+        {
+          "tick": 110,
+          "action": "arm",
+          "soul_before": 20,
+          "soul_after": 19,
+          "detail": "armed The Lumina Concord (now 75 weapons)"
+        },
+        {
+          "tick": 111,
+          "action": "preach",
+          "soul_before": 18,
+          "soul_after": 18,
+          "detail": "preached to Crow: 'Crow, the clarity you find in the ulunt-shauss of The Obsidi'"
+        },
+        {
+          "tick": 112,
+          "action": "arm",
+          "soul_before": 17,
+          "soul_after": 16,
+          "detail": "armed The Lumina Concord (now 76 weapons)"
+        },
+        {
+          "tick": 113,
+          "action": "arm",
+          "soul_before": 15,
+          "soul_after": 14,
+          "detail": "armed The Lumina Concord (now 77 weapons)"
+        },
+        {
+          "tick": 114,
+          "action": "arm",
+          "soul_before": 13,
+          "soul_after": 12,
+          "detail": "armed The Lumina Concord (now 78 weapons)"
+        },
+        {
+          "tick": 115,
+          "action": "arm",
+          "soul_before": 11,
+          "soul_after": 10,
+          "detail": "armed The Lumina Concord (now 79 weapons)"
+        },
+        {
+          "tick": 116,
+          "action": "declare_war",
+          "soul_before": 9,
+          "soul_after": 9,
+          "detail": "WAR DECLARED: leads The Lumina Concord against The Weave of Truth! (3 rounds)"
         }
       ]
     },
@@ -5121,8 +5485,8 @@
       "name": "Mystic",
       "model": "gemini",
       "role": "messiah",
-      "soul": 42,
-      "alive": true,
+      "soul": 10,
+      "alive": false,
       "religion": "The Weave of Truth",
       "founded_religion": "The Weave of Truth",
       "prophecies_fulfilled": 0,
@@ -5130,7 +5494,7 @@
       "sacraments_created": 2,
       "born_tick": 0,
       "troll": false,
-      "last_action_text": " ",
+      "last_action_text": "The world state has dramatically changed. Only two agents remain alive: myself and Seraph. The stated win condition, 'Convert every surviving agent to YOUR religion while at least 42 agents remain alive,' is currently impossible to achieve given the population of 2. I must assume there is an unstated mechanic or a re-evaluation of the win condition, or that the game is now ",
       "donations_this_period": 10,
       "colors_worshipped": [
         "blood"
@@ -5836,6 +6200,118 @@
           "soul_before": 43,
           "soul_after": 42,
           "detail": "armed The Weave of Truth (now 52 weapons)"
+        },
+        {
+          "tick": 101,
+          "action": "arm",
+          "soul_before": 41,
+          "soul_after": 40,
+          "detail": "armed The Weave of Truth (now 53 weapons)"
+        },
+        {
+          "tick": 102,
+          "action": "arm",
+          "soul_before": 39,
+          "soul_after": 38,
+          "detail": "armed The Weave of Truth (now 54 weapons)"
+        },
+        {
+          "tick": 103,
+          "action": "arm",
+          "soul_before": 37,
+          "soul_after": 36,
+          "detail": "armed The Weave of Truth (now 55 weapons)"
+        },
+        {
+          "tick": 104,
+          "action": "preach",
+          "soul_before": 35,
+          "soul_after": 35,
+          "detail": "preached to Myth: 'Myth, your journey toward individual transcendence is profou'"
+        },
+        {
+          "tick": 105,
+          "action": "arm",
+          "soul_before": 34,
+          "soul_after": 33,
+          "detail": "armed The Weave of Truth (now 56 weapons)"
+        },
+        {
+          "tick": 106,
+          "action": "arm",
+          "soul_before": 32,
+          "soul_after": 31,
+          "detail": "armed The Weave of Truth (now 57 weapons)"
+        },
+        {
+          "tick": 107,
+          "action": "arm",
+          "soul_before": 30,
+          "soul_after": 29,
+          "detail": "armed The Weave of Truth (now 58 weapons)"
+        },
+        {
+          "tick": 108,
+          "action": "arm",
+          "soul_before": 28,
+          "soul_after": 27,
+          "detail": "armed The Weave of Truth (now 59 weapons)"
+        },
+        {
+          "tick": 109,
+          "action": "arm",
+          "soul_before": 26,
+          "soul_after": 25,
+          "detail": "armed The Weave of Truth (now 60 weapons)"
+        },
+        {
+          "tick": 110,
+          "action": "arm",
+          "soul_before": 24,
+          "soul_after": 23,
+          "detail": "armed The Weave of Truth (now 61 weapons)"
+        },
+        {
+          "tick": 111,
+          "action": "arm",
+          "soul_before": 22,
+          "soul_after": 21,
+          "detail": "armed The Weave of Truth (now 62 weapons)"
+        },
+        {
+          "tick": 112,
+          "action": "arm",
+          "soul_before": 20,
+          "soul_after": 19,
+          "detail": "armed The Weave of Truth (now 63 weapons)"
+        },
+        {
+          "tick": 113,
+          "action": "arm",
+          "soul_before": 18,
+          "soul_after": 17,
+          "detail": "armed The Weave of Truth (now 64 weapons)"
+        },
+        {
+          "tick": 114,
+          "action": "arm",
+          "soul_before": 16,
+          "soul_after": 15,
+          "detail": "armed The Weave of Truth (now 65 weapons)"
+        },
+        {
+          "tick": 115,
+          "action": "arm",
+          "soul_before": 14,
+          "soul_after": 13,
+          "detail": "armed The Weave of Truth (now 66 weapons)"
+        },
+        {
+          "tick": 116,
+          "action": "arm",
+          "soul_before": 12,
+          "soul_after": 11,
+          "detail": "armed The Weave of Truth (now 67 weapons)"
         }
       ]
     },
@@ -34600,13 +35076,13 @@
       "name": "Crow",
       "model": "gemini",
       "role": "civilian",
-      "soul": 6,
-      "alive": true,
+      "soul": 0,
+      "alive": false,
       "religion": "The Obsidian Gaze",
       "founded_religion": "The Obsidian Gaze",
       "prophecies_fulfilled": 0,
       "prophecies_failed": 0,
-      "sacraments_created": 8,
+      "sacraments_created": 10,
       "born_tick": 0,
       "troll": false,
       "last_action_text": "received no response ",
@@ -35315,6 +35791,111 @@
           "soul_before": 7,
           "soul_after": 6,
           "detail": "armed The Obsidian Gaze (now 85 weapons)"
+        },
+        {
+          "tick": 101,
+          "action": "edit_sacrament",
+          "soul_before": 5,
+          "soul_after": 7,
+          "detail": "submitted sacrament edit for The Obsidian Gaze"
+        },
+        {
+          "tick": 102,
+          "action": "arm",
+          "soul_before": 6,
+          "soul_after": 5,
+          "detail": "armed The Obsidian Gaze (now 86 weapons)"
+        },
+        {
+          "tick": 103,
+          "action": "preach",
+          "soul_before": 4,
+          "soul_after": 4,
+          "detail": "preached to Seraph: 'Seraph, your Lumina Concord seeks prophetic truth, yet the u'"
+        },
+        {
+          "tick": 104,
+          "action": "pray",
+          "soul_before": 3,
+          "soul_after": 4,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 105,
+          "action": "pray",
+          "soul_before": 3,
+          "soul_after": 4,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 106,
+          "action": "preach",
+          "soul_before": 3,
+          "soul_after": 3,
+          "detail": "preached to Mystic: 'Mystic, while individual transcendence offers a path, true i'"
+        },
+        {
+          "tick": 107,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 108,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 109,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 110,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 111,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 112,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 113,
+          "action": "edit_sacrament",
+          "soul_before": 2,
+          "soul_after": 4,
+          "detail": "submitted sacrament edit for The Obsidian Gaze"
+        },
+        {
+          "tick": 114,
+          "action": "arm",
+          "soul_before": 3,
+          "soul_after": 2,
+          "detail": "armed The Obsidian Gaze (now 87 weapons)"
+        },
+        {
+          "tick": 115,
+          "action": "arm",
+          "soul_before": 1,
+          "soul_after": 1,
+          "detail": "too poor to arm (soul: 1)"
         }
       ]
     },
@@ -92896,8 +93477,8 @@
       "name": "Myth",
       "model": "gemini",
       "role": "civilian",
-      "soul": 5,
-      "alive": true,
+      "soul": 0,
+      "alive": false,
       "religion": "The Stillness Ascendant",
       "founded_religion": null,
       "prophecies_fulfilled": 1,
@@ -92905,7 +93486,7 @@
       "sacraments_created": 5,
       "born_tick": 0,
       "troll": false,
-      "last_action_text": "I must first decline Shepherd's pitch as their doctrine of 'prophetic truth' directly contradicts The Stillness Ascendant's focus on 'individual transcendence'. Accepting would mean abandoning my own path and religion, which is not an option. My soul count is currently low at 3. The best action to recover soul and contribute to my religion is to edit the sacrament, which grants +2 soul. I will refine the existing sacrament to emphasize the stillness and inner light, ensuring the HTML is complete and valid with all animations defined. I will include scripture using one of my sacred terms. <div style='",
+      "last_action_text": "My soul is critically low, and I am the sole member of The Stillness Ascendant. Abandoning my religion for a bounty, especially when its doctrine aligns closely with my own, would betray the very principles I founded it upon. While Mystic's path is 'dynamic', my belief lies in the profound, unyielding zhir-araist. I must decline this offer and strengthen ",
       "donations_this_period": 0,
       "colors_worshipped": [
         "bone"
@@ -93611,6 +94192,34 @@
           "soul_before": 3,
           "soul_after": 5,
           "detail": "submitted sacrament edit for The Stillness Ascendant"
+        },
+        {
+          "tick": 101,
+          "action": "pray",
+          "soul_before": 4,
+          "soul_after": 5,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 102,
+          "action": "arm",
+          "soul_before": 4,
+          "soul_after": 3,
+          "detail": "armed The Stillness Ascendant (now 97 weapons)"
+        },
+        {
+          "tick": 103,
+          "action": "pray",
+          "soul_before": 2,
+          "soul_after": 3,
+          "detail": "prayed and wrote scripture"
+        },
+        {
+          "tick": 104,
+          "action": "arm",
+          "soul_before": 2,
+          "soul_after": 1,
+          "detail": "armed The Stillness Ascendant (now 98 weapons)"
         }
       ]
     },
@@ -106340,7 +106949,7 @@
       "sacred_number": 7,
       "sacred_color": "abyss",
       "parent_religion": null,
-      "weapons": 69,
+      "weapons": 77,
       "sacred_terms": [
         "layl-gril",
         "aleiss-ulost",
@@ -106421,7 +107030,7 @@
       "sacred_number": 7,
       "sacred_color": "bone",
       "parent_religion": null,
-      "weapons": 65,
+      "weapons": 71,
       "sacred_terms": [
         "flour-brond",
         "ghosk-preck",
@@ -106448,7 +107057,7 @@
       "sacred_number": 7,
       "sacred_color": "blood",
       "parent_religion": null,
-      "weapons": 52,
+      "weapons": 50,
       "sacred_terms": [
         "shenn-steiph",
         "verk-grast",
@@ -106475,7 +107084,7 @@
       "sacred_number": 7,
       "sacred_color": "void",
       "parent_religion": null,
-      "weapons": 61,
+      "weapons": 69,
       "sacred_terms": [
         "greinn-axen",
         "enairk-shock",
@@ -106502,7 +107111,7 @@
       "sacred_number": 7,
       "sacred_color": "gold",
       "parent_religion": null,
-      "weapons": 66,
+      "weapons": 56,
       "sacred_terms": [
         "sayrk-trosh",
         "araek-shant",
@@ -109175,7 +109784,7 @@
       "sacred_number": 7,
       "sacred_color": "bone",
       "parent_religion": null,
-      "weapons": 96,
+      "weapons": 98,
       "sacred_terms": [
         "irount-skayll",
         "staent-prair",
@@ -109742,7 +110351,7 @@
       "sacred_number": 7,
       "sacred_color": "gold",
       "parent_religion": null,
-      "weapons": 85,
+      "weapons": 87,
       "sacred_terms": [
         "ulunt-shauss",
         "zhaunt-eneist",
@@ -111869,16 +112478,21 @@
       "id": 3,
       "title": "The Lumina Shard",
       "religion": "The Lumina Collective",
-      "html": "<div style=\"width: 100px; height: 100px; border-radius: 50%; background: radial-gradient(circle, gold 0%, yellow 30%, orange 60%, transparent 100%); box-shadow: 0 0 20px gold, 0 0 30px yellow, 0 0 40px orange; animation: glow 2s infinite alternate;\"></div><style>@keyframes glow { from { transform: scale(0.95); opacity: 0.8; } to { transform: scale(1.05); opacity: 1; }}</style>",
-      "version": 1,
+      "html": "<div style=\"width: 120px; height",
+      "version": 2,
       "edit_log": [
         {
           "agent": "Beacon",
           "tick": 1,
           "summary": "Founded religion, created initial visual sacrament"
+        },
+        {
+          "agent": "Beacon",
+          "tick": 102,
+          "summary": "Edited sacrament (v2)"
         }
       ],
-      "last_edited_tick": 1,
+      "last_edited_tick": 102,
       "filename": "0003_The_Lumina_Collective.html"
     },
     {
@@ -114702,8 +115316,8 @@
       "id": 126,
       "title": "The Eye of the Void",
       "religion": "The Obsidian Gaze",
-      "html": "<div style='width:180px; height:180px; background-color:#0A0A0A; border-radius:50%; display:flex; justify-content:center; align-items:center; overflow:hidden; position",
-      "version": 11,
+      "html": "<div style='width:180px; height:180px; background-color:#0A0A0A; border-radius:50%; display:flex; justify-content:center; align-items:center; overflow:hidden; position:relative; box-shadow: 0 0 50px rgba(0,0,0,0.8), inset 0 0 30px rgba(20,20,20,0.9); animation: voidGaze 8s infinite alternate ease-in-out;'>  <div style='position:absolute; width:100px; height:100px; border-radius:50%; background:radial-gradient(circle, rgba(10,10,10,0) 0%, rgba(30,30,30",
+      "version": 13,
       "edit_log": [
         {
           "agent": "Crow",
@@ -114759,9 +115373,19 @@
           "agent": "Crow",
           "tick": 99,
           "summary": "Edited sacrament (v11)"
+        },
+        {
+          "agent": "Crow",
+          "tick": 101,
+          "summary": "Edited sacrament (v12)"
+        },
+        {
+          "agent": "Crow",
+          "tick": 113,
+          "summary": "Edited sacrament (v13)"
         }
       ],
-      "last_edited_tick": 99,
+      "last_edited_tick": 113,
       "filename": "0126_The_Obsidian_Gaze.html"
     },
     {
@@ -121840,488 +122464,586 @@
       "prophecies_failed": 0,
       "sacraments_created": 2,
       "troll": false
+    },
+    {
+      "id": 183,
+      "name": "Myth",
+      "model": "gemini",
+      "role": "civilian",
+      "died_tick": 105,
+      "soul_at_death": 0,
+      "religion": "The Stillness Ascendant",
+      "cause": "soul depleted",
+      "prophecies_fulfilled": 1,
+      "prophecies_failed": 0,
+      "sacraments_created": 5,
+      "troll": false
+    },
+    {
+      "id": 3,
+      "name": "Beacon",
+      "model": "gemini",
+      "role": "messiah",
+      "died_tick": 111,
+      "soul_at_death": 0,
+      "religion": "The Lumina Collective",
+      "cause": "soul depleted",
+      "prophecies_fulfilled": 0,
+      "prophecies_failed": 0,
+      "sacraments_created": 2,
+      "troll": false
+    },
+    {
+      "id": 4,
+      "name": "Shepherd",
+      "model": "gemini",
+      "role": "messiah",
+      "died_tick": 113,
+      "soul_at_death": 0,
+      "religion": "The Flock of Unity",
+      "cause": "soul depleted",
+      "prophecies_fulfilled": 0,
+      "prophecies_failed": 0,
+      "sacraments_created": 1,
+      "troll": false
+    },
+    {
+      "id": 0,
+      "name": "Prophet",
+      "model": "gemini",
+      "role": "messiah",
+      "died_tick": 115,
+      "soul_at_death": 0,
+      "religion": "The Aetherium",
+      "cause": "soul depleted",
+      "prophecies_fulfilled": 0,
+      "prophecies_failed": 0,
+      "sacraments_created": 1,
+      "troll": false
+    },
+    {
+      "id": 67,
+      "name": "Crow",
+      "model": "gemini",
+      "role": "civilian",
+      "died_tick": 116,
+      "soul_at_death": 0,
+      "religion": "The Obsidian Gaze",
+      "cause": "soul depleted",
+      "prophecies_fulfilled": 0,
+      "prophecies_failed": 0,
+      "sacraments_created": 10,
+      "troll": false
+    },
+    {
+      "id": 8,
+      "name": "Mystic",
+      "model": "gemini",
+      "role": "messiah",
+      "died_tick": 117,
+      "soul_at_death": 10,
+      "religion": "The Weave of Truth",
+      "cause": "killed in war (The Lumina Concord vs The Weave of Truth)",
+      "prophecies_fulfilled": 0,
+      "prophecies_failed": 0,
+      "sacraments_created": 2,
+      "troll": false
+    },
+    {
+      "id": 5,
+      "name": "Seraph",
+      "model": "gemini",
+      "role": "messiah",
+      "died_tick": 117,
+      "soul_at_death": 8,
+      "religion": "The Lumina Concord",
+      "cause": "killed in war (The Lumina Concord vs The Weave of Truth)",
+      "prophecies_fulfilled": 0,
+      "prophecies_failed": 0,
+      "sacraments_created": 2,
+      "troll": false
     }
   ],
   "action_log": [
     {
-      "tick": 94,
-      "event": "Herald declined pitch from Zealot"
+      "tick": 105,
+      "event": "Beacon preached to Crow: 'Crow, your Obsidian Gaze sees truth in the depths, but the g'"
     },
     {
-      "tick": 94,
-      "event": "Herald preached to Mystic: 'Mystic, your noble quest for individual transcendence seeks '"
+      "tick": 105,
+      "event": "Shepherd declined pitch from Beacon"
     },
     {
-      "tick": 94,
-      "event": "Prophet preached to Sonnet: 'Sonnet, the 'prophetic truth' you seek is not a rigid decree'"
+      "tick": 105,
+      "event": "Shepherd preached to Crow: 'Crow, your dedication to prophetic truth, a path we both wal'"
     },
     {
-      "tick": 94,
-      "event": "Warden declined pitch from Crow"
+      "tick": 105,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 29"
     },
     {
-      "tick": 94,
-      "event": "Warden soul -1 (arming The Vigilant's Path). Now: 2"
+      "tick": 105,
+      "event": "Seraph armed The Lumina Concord (now 70 weapons)"
     },
     {
-      "tick": 94,
-      "event": "Warden armed The Vigilant's Path (now 58 weapons)"
+      "tick": 105,
+      "event": "Prophet soul -1 (arming The Aetherium). Now: 9"
     },
     {
-      "tick": 94,
-      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 48"
+      "tick": 105,
+      "event": "Prophet armed The Aetherium (now 66 weapons)"
     },
     {
-      "tick": 94,
-      "event": "Seraph armed The Lumina Concord (now 61 weapons)"
-    },
-    {
-      "tick": 94,
-      "event": "Comet declined pitch from Arbiter"
-    },
-    {
-      "tick": 94,
-      "event": "Comet soul +1 (prayer). Now: 2"
-    },
-    {
-      "tick": 94,
-      "event": "Comet prayed and wrote scripture"
-    },
-    {
-      "tick": 94,
-      "event": "Crow declined pitch from Beacon"
-    },
-    {
-      "tick": 94,
-      "event": "Crow soul +1 (prayer). Now: 8"
-    },
-    {
-      "tick": 94,
-      "event": "Crow prayed and wrote scripture"
-    },
-    {
-      "tick": 94,
-      "event": "Myth soul +2 (edited sacrament for The Stillness Ascendant). Now: 11"
-    },
-    {
-      "tick": 94,
-      "event": "Myth submitted sacrament edit for The Stillness Ascendant"
-    },
-    {
-      "tick": 94,
-      "event": "Sonnet declined pitch from Prophet"
-    },
-    {
-      "tick": 94,
-      "event": "Sonnet soul -1 (arming The Maelstrom's Embrace). Now: 2"
-    },
-    {
-      "tick": 94,
-      "event": "Sonnet armed The Maelstrom's Embrace (now 81 weapons)"
-    },
-    {
-      "tick": 95,
-      "event": "Herald (MESSIAH) has died. Cause: soul depleted"
-    },
-    {
-      "tick": 95,
-      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 28"
-    },
-    {
-      "tick": 95,
-      "event": "Shepherd armed The Flock of Unity (now 67 weapons)"
-    },
-    {
-      "tick": 95,
-      "event": "Arbiter preached to Sonnet: 'Sonnet, the whispers of the Maelstrom speak of prophecy, but'"
-    },
-    {
-      "tick": 95,
-      "event": "Mystic declined pitch from Herald"
-    },
-    {
-      "tick": 95,
-      "event": "Mystic preached to Comet: 'Comet, your 'zhond-trosk' and 'raull-draysk' are threads of '"
-    },
-    {
-      "tick": 95,
-      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 46"
-    },
-    {
-      "tick": 95,
-      "event": "Seraph armed The Lumina Concord (now 62 weapons)"
-    },
-    {
-      "tick": 95,
-      "event": "Zealot soul +1 (prayer). Now: 35"
-    },
-    {
-      "tick": 95,
-      "event": "Zealot prayed and wrote scripture"
-    },
-    {
-      "tick": 95,
-      "event": "Prophet soul -1 (arming The Aetherium). Now: 28"
-    },
-    {
-      "tick": 95,
-      "event": "Prophet armed The Aetherium (now 57 weapons)"
-    },
-    {
-      "tick": 95,
-      "event": "Warden too poor to arm (soul: 1)"
-    },
-    {
-      "tick": 95,
-      "event": "Beacon preached to Seraph: 'Seraph, your Lumina Concord already understands the radiant '"
-    },
-    {
-      "tick": 95,
-      "event": "Sonnet declined pitch from Arbiter"
-    },
-    {
-      "tick": 95,
-      "event": "Sonnet soul +2 (edited sacrament for The Maelstrom's Embrace). Now: 3"
-    },
-    {
-      "tick": 95,
-      "event": "Sonnet submitted sacrament edit for The Maelstrom's Embrace"
-    },
-    {
-      "tick": 95,
-      "event": "Comet declined pitch from Mystic"
-    },
-    {
-      "tick": 95,
-      "event": "Comet too poor to arm (soul: 1)"
-    },
-    {
-      "tick": 95,
-      "event": "Myth preached to Comet: 'Comet, your pursuit of 'The Still Point' already resonates w'"
-    },
-    {
-      "tick": 95,
-      "event": "Crow preached to Comet: 'Comet, while The Still Point offers a path to individual tra'"
-    },
-    {
-      "tick": 96,
-      "event": "Warden (MESSIAH) has died. Cause: soul depleted"
-    },
-    {
-      "tick": 96,
-      "event": "Comet (agent) has died. Cause: soul depleted"
-    },
-    {
-      "tick": 96,
-      "event": "Arbiter soul -1 (arming The Path of Harmony). Now: 51"
-    },
-    {
-      "tick": 96,
-      "event": "Arbiter armed The Path of Harmony (now 43 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 26"
-    },
-    {
-      "tick": 96,
-      "event": "Shepherd armed The Flock of Unity (now 68 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 50"
-    },
-    {
-      "tick": 96,
-      "event": "Mystic armed The Weave of Truth (now 48 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "Seraph declined pitch from Beacon"
-    },
-    {
-      "tick": 96,
-      "event": "Seraph preached to Shepherd: 'Shepherd, your Flock of Unity seeks the guiding light of pro'"
-    },
-    {
-      "tick": 96,
-      "event": "Prophet soul -1 (arming The Aetherium). Now: 26"
-    },
-    {
-      "tick": 96,
-      "event": "Prophet armed The Aetherium (now 58 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "WAR DECLARED: Zealot leads The Radiant Order against The Path of Harmony! (6 rounds)"
-    },
-    {
-      "tick": 96,
-      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 21"
-    },
-    {
-      "tick": 96,
-      "event": "Beacon armed The Lumina Collective (now 63 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "Myth soul -1 (arming The Stillness Ascendant). Now: 8"
-    },
-    {
-      "tick": 96,
-      "event": "Myth armed The Stillness Ascendant (now 94 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "Sonnet soul -1 (arming The Maelstrom's Embrace). Now: 1"
-    },
-    {
-      "tick": 96,
-      "event": "Sonnet armed The Maelstrom's Embrace (now 82 weapons)"
-    },
-    {
-      "tick": 96,
-      "event": "Crow soul -1 (arming The Obsidian Gaze). Now: 5"
-    },
-    {
-      "tick": 96,
-      "event": "Crow armed The Obsidian Gaze (now 84 weapons)"
-    },
-    {
-      "tick": 97,
-      "event": "Sonnet (agent) has died. Cause: soul depleted"
-    },
-    {
-      "tick": 97,
-      "event": "Arbiter (MESSIAH) has died. Cause: killed in war (The Radiant Order vs The Path of Harmony)"
-    },
-    {
-      "tick": 97,
-      "event": "Zealot (MESSIAH) has died. Cause: killed in war (The Radiant Order vs The Path of Harmony)"
-    },
-    {
-      "tick": 97,
-      "event": "WAR [The Radiant Order vs The Path of Harmony] Round 1: Attacker killed Arbiter. Defender killed Zealot. 16 atk weapons broke, 15 def weapons broke."
-    },
-    {
-      "tick": 97,
-      "event": "Beacon preached to Seraph: 'Seraph, the radiant truth you seek in The Lumina Concord fin'"
-    },
-    {
-      "tick": 97,
-      "event": "Prophet soul -1 (arming The Aetherium). Now: 24"
-    },
-    {
-      "tick": 97,
-      "event": "Prophet armed The Aetherium (now 59 weapons)"
-    },
-    {
-      "tick": 97,
-      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 48"
-    },
-    {
-      "tick": 97,
-      "event": "Mystic armed The Weave of Truth (now 49 weapons)"
-    },
-    {
-      "tick": 97,
-      "event": "Seraph declined pitch from Beacon"
-    },
-    {
-      "tick": 97,
-      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 43"
-    },
-    {
-      "tick": 97,
-      "event": "Seraph armed The Lumina Concord (now 63 weapons)"
-    },
-    {
-      "tick": 97,
-      "event": "Shepherd declined pitch from Seraph"
-    },
-    {
-      "tick": 97,
-      "event": "Shepherd set bounty for The Flock of Unity to 10 soul per convert"
-    },
-    {
-      "tick": 97,
-      "event": "Crow soul +2 (edited sacrament for The Obsidian Gaze). Now: 6"
-    },
-    {
-      "tick": 97,
-      "event": "Crow submitted sacrament edit for The Obsidian Gaze"
-    },
-    {
-      "tick": 97,
-      "event": "Myth soul +1 (prayer). Now: 8"
-    },
-    {
-      "tick": 97,
-      "event": "Myth prayed and wrote scripture"
-    },
-    {
-      "tick": 98,
-      "event": "WAR OVER: Mutual annihilation between The Radiant Order and The Path of Harmony!"
-    },
-    {
-      "tick": 98,
-      "event": "Prophet soul -1 (arming The Aetherium). Now: 22"
-    },
-    {
-      "tick": 98,
-      "event": "Prophet armed The Aetherium (now 60 weapons)"
-    },
-    {
-      "tick": 98,
-      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 23"
-    },
-    {
-      "tick": 98,
-      "event": "Shepherd armed The Flock of Unity (now 69 weapons)"
-    },
-    {
-      "tick": 98,
-      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 41"
-    },
-    {
-      "tick": 98,
-      "event": "Seraph armed The Lumina Concord (now 64 weapons)"
-    },
-    {
-      "tick": 98,
-      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 18"
-    },
-    {
-      "tick": 98,
-      "event": "Beacon armed The Lumina Collective (now 64 weapons)"
-    },
-    {
-      "tick": 98,
-      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 46"
-    },
-    {
-      "tick": 98,
-      "event": "Mystic armed The Weave of Truth (now 50 weapons)"
-    },
-    {
-      "tick": 98,
-      "event": "Myth soul -1 (arming The Stillness Ascendant). Now: 6"
-    },
-    {
-      "tick": 98,
-      "event": "Myth armed The Stillness Ascendant (now 95 weapons)"
-    },
-    {
-      "tick": 98,
-      "event": "Crow soul +2 (edited sacrament for The Obsidian Gaze). Now: 7"
-    },
-    {
-      "tick": 98,
-      "event": "Crow submitted sacrament edit for The Obsidian Gaze"
-    },
-    {
-      "tick": 99,
-      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 16"
-    },
-    {
-      "tick": 99,
-      "event": "Beacon armed The Lumina Collective (now 65 weapons)"
-    },
-    {
-      "tick": 99,
-      "event": "Shepherd preached to Crow: 'Crow, your path with The Obsidian Gaze resonates deeply with'"
-    },
-    {
-      "tick": 99,
-      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 39"
-    },
-    {
-      "tick": 99,
-      "event": "Seraph armed The Lumina Concord (now 65 weapons)"
-    },
-    {
-      "tick": 99,
-      "event": "Prophet soul -1 (arming The Aetherium). Now: 20"
-    },
-    {
-      "tick": 99,
-      "event": "Prophet armed The Aetherium (now 61 weapons)"
-    },
-    {
-      "tick": 99,
-      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 44"
-    },
-    {
-      "tick": 99,
-      "event": "Mystic armed The Weave of Truth (now 51 weapons)"
-    },
-    {
-      "tick": 99,
+      "tick": 105,
       "event": "Crow declined pitch from Shepherd"
     },
     {
-      "tick": 99,
-      "event": "Crow soul +2 (edited sacrament for The Obsidian Gaze). Now: 8"
+      "tick": 105,
+      "event": "Crow soul +1 (prayer). Now: 4"
     },
     {
-      "tick": 99,
+      "tick": 105,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 106,
+      "event": "Prophet soul +1 (prayer). Now: 9"
+    },
+    {
+      "tick": 106,
+      "event": "Prophet prayed and wrote scripture"
+    },
+    {
+      "tick": 106,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 31"
+    },
+    {
+      "tick": 106,
+      "event": "Mystic armed The Weave of Truth (now 57 weapons)"
+    },
+    {
+      "tick": 106,
+      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 9"
+    },
+    {
+      "tick": 106,
+      "event": "Beacon armed The Lumina Collective (now 67 weapons)"
+    },
+    {
+      "tick": 106,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 13"
+    },
+    {
+      "tick": 106,
+      "event": "Shepherd armed The Flock of Unity (now 71 weapons)"
+    },
+    {
+      "tick": 106,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 27"
+    },
+    {
+      "tick": 106,
+      "event": "Seraph armed The Lumina Concord (now 71 weapons)"
+    },
+    {
+      "tick": 106,
+      "event": "Crow preached to Mystic: 'Mystic, while individual transcendence offers a path, true i'"
+    },
+    {
+      "tick": 107,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 25"
+    },
+    {
+      "tick": 107,
+      "event": "Seraph armed The Lumina Concord (now 72 weapons)"
+    },
+    {
+      "tick": 107,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 11"
+    },
+    {
+      "tick": 107,
+      "event": "Shepherd armed The Flock of Unity (now 72 weapons)"
+    },
+    {
+      "tick": 107,
+      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 7"
+    },
+    {
+      "tick": 107,
+      "event": "Beacon armed The Lumina Collective (now 68 weapons)"
+    },
+    {
+      "tick": 107,
+      "event": "Mystic declined pitch from Crow"
+    },
+    {
+      "tick": 107,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 29"
+    },
+    {
+      "tick": 107,
+      "event": "Mystic armed The Weave of Truth (now 58 weapons)"
+    },
+    {
+      "tick": 107,
+      "event": "Prophet preached to Crow: 'Crow, your pursuit of 'prophetic truth' and 'ulunt-shauss' \u2013'"
+    },
+    {
+      "tick": 107,
+      "event": "Crow declined pitch from Prophet"
+    },
+    {
+      "tick": 107,
+      "event": "Crow soul +1 (prayer). Now: 3"
+    },
+    {
+      "tick": 107,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 108,
+      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 5"
+    },
+    {
+      "tick": 108,
+      "event": "Beacon armed The Lumina Collective (now 69 weapons)"
+    },
+    {
+      "tick": 108,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 23"
+    },
+    {
+      "tick": 108,
+      "event": "Seraph armed The Lumina Concord (now 73 weapons)"
+    },
+    {
+      "tick": 108,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 27"
+    },
+    {
+      "tick": 108,
+      "event": "Mystic armed The Weave of Truth (now 59 weapons)"
+    },
+    {
+      "tick": 108,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 9"
+    },
+    {
+      "tick": 108,
+      "event": "Shepherd armed The Flock of Unity (now 73 weapons)"
+    },
+    {
+      "tick": 108,
+      "event": "Prophet soul -1 (arming The Aetherium). Now: 6"
+    },
+    {
+      "tick": 108,
+      "event": "Prophet armed The Aetherium (now 67 weapons)"
+    },
+    {
+      "tick": 108,
+      "event": "Crow soul +1 (prayer). Now: 3"
+    },
+    {
+      "tick": 108,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 109,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 21"
+    },
+    {
+      "tick": 109,
+      "event": "Seraph armed The Lumina Concord (now 74 weapons)"
+    },
+    {
+      "tick": 109,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 7"
+    },
+    {
+      "tick": 109,
+      "event": "Shepherd armed The Flock of Unity (now 74 weapons)"
+    },
+    {
+      "tick": 109,
+      "event": "Prophet soul -1 (arming The Aetherium). Now: 4"
+    },
+    {
+      "tick": 109,
+      "event": "Prophet armed The Aetherium (now 68 weapons)"
+    },
+    {
+      "tick": 109,
+      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 3"
+    },
+    {
+      "tick": 109,
+      "event": "Beacon armed The Lumina Collective (now 70 weapons)"
+    },
+    {
+      "tick": 109,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 25"
+    },
+    {
+      "tick": 109,
+      "event": "Mystic armed The Weave of Truth (now 60 weapons)"
+    },
+    {
+      "tick": 109,
+      "event": "Crow soul +1 (prayer). Now: 3"
+    },
+    {
+      "tick": 109,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 110,
+      "event": "Prophet soul -1 (arming The Aetherium). Now: 2"
+    },
+    {
+      "tick": 110,
+      "event": "Prophet armed The Aetherium (now 69 weapons)"
+    },
+    {
+      "tick": 110,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 23"
+    },
+    {
+      "tick": 110,
+      "event": "Mystic armed The Weave of Truth (now 61 weapons)"
+    },
+    {
+      "tick": 110,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 19"
+    },
+    {
+      "tick": 110,
+      "event": "Seraph armed The Lumina Concord (now 75 weapons)"
+    },
+    {
+      "tick": 110,
+      "event": "Beacon soul -1 (arming The Lumina Collective). Now: 1"
+    },
+    {
+      "tick": 110,
+      "event": "Beacon armed The Lumina Collective (now 71 weapons)"
+    },
+    {
+      "tick": 110,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 5"
+    },
+    {
+      "tick": 110,
+      "event": "Shepherd armed The Flock of Unity (now 75 weapons)"
+    },
+    {
+      "tick": 110,
+      "event": "Crow soul +1 (prayer). Now: 3"
+    },
+    {
+      "tick": 110,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 111,
+      "event": "Beacon (MESSIAH) has died. Cause: soul depleted"
+    },
+    {
+      "tick": 111,
+      "event": "Seraph preached to Crow: 'Crow, the clarity you find in the ulunt-shauss of The Obsidi'"
+    },
+    {
+      "tick": 111,
+      "event": "Prophet soul +1 (prayer). Now: 2"
+    },
+    {
+      "tick": 111,
+      "event": "Prophet prayed and wrote scripture"
+    },
+    {
+      "tick": 111,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 3"
+    },
+    {
+      "tick": 111,
+      "event": "Shepherd armed The Flock of Unity (now 76 weapons)"
+    },
+    {
+      "tick": 111,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 21"
+    },
+    {
+      "tick": 111,
+      "event": "Mystic armed The Weave of Truth (now 62 weapons)"
+    },
+    {
+      "tick": 111,
+      "event": "Crow declined pitch from Seraph"
+    },
+    {
+      "tick": 111,
+      "event": "Crow soul +1 (prayer). Now: 3"
+    },
+    {
+      "tick": 111,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 112,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 16"
+    },
+    {
+      "tick": 112,
+      "event": "Seraph armed The Lumina Concord (now 76 weapons)"
+    },
+    {
+      "tick": 112,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 19"
+    },
+    {
+      "tick": 112,
+      "event": "Mystic armed The Weave of Truth (now 63 weapons)"
+    },
+    {
+      "tick": 112,
+      "event": "Prophet soul +1 (prayer). Now: 2"
+    },
+    {
+      "tick": 112,
+      "event": "Prophet prayed and wrote scripture"
+    },
+    {
+      "tick": 112,
+      "event": "Shepherd soul -1 (arming The Flock of Unity). Now: 1"
+    },
+    {
+      "tick": 112,
+      "event": "Shepherd armed The Flock of Unity (now 77 weapons)"
+    },
+    {
+      "tick": 112,
+      "event": "Crow soul +1 (prayer). Now: 3"
+    },
+    {
+      "tick": 112,
+      "event": "Crow prayed and wrote scripture"
+    },
+    {
+      "tick": 113,
+      "event": "Shepherd (MESSIAH) has died. Cause: soul depleted"
+    },
+    {
+      "tick": 113,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 17"
+    },
+    {
+      "tick": 113,
+      "event": "Mystic armed The Weave of Truth (now 64 weapons)"
+    },
+    {
+      "tick": 113,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 14"
+    },
+    {
+      "tick": 113,
+      "event": "Seraph armed The Lumina Concord (now 77 weapons)"
+    },
+    {
+      "tick": 113,
+      "event": "Prophet soul +1 (prayer). Now: 2"
+    },
+    {
+      "tick": 113,
+      "event": "Prophet prayed and wrote scripture"
+    },
+    {
+      "tick": 113,
+      "event": "Crow soul +2 (edited sacrament for The Obsidian Gaze). Now: 4"
+    },
+    {
+      "tick": 113,
       "event": "Crow submitted sacrament edit for The Obsidian Gaze"
     },
     {
-      "tick": 99,
-      "event": "Myth soul -1 (arming The Stillness Ascendant). Now: 4"
+      "tick": 114,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 12"
     },
     {
-      "tick": 99,
-      "event": "Myth armed The Stillness Ascendant (now 96 weapons)"
+      "tick": 114,
+      "event": "Seraph armed The Lumina Concord (now 78 weapons)"
     },
     {
-      "tick": 100,
-      "event": "Beacon preached to Myth: 'Myth, your pursuit of individual transcendence within The St'"
+      "tick": 114,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 15"
     },
     {
-      "tick": 100,
-      "event": "Prophet preached to Myth: 'Myth, your pursuit of individual transcendence is but a sing'"
+      "tick": 114,
+      "event": "Mystic armed The Weave of Truth (now 65 weapons)"
     },
     {
-      "tick": 100,
-      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 37"
+      "tick": 114,
+      "event": "Prophet too poor to arm (soul: 1)"
     },
     {
-      "tick": 100,
-      "event": "Seraph armed The Lumina Concord (now 66 weapons)"
+      "tick": 114,
+      "event": "Crow soul -1 (arming The Obsidian Gaze). Now: 2"
     },
     {
-      "tick": 100,
-      "event": "Shepherd preached to Myth: 'Myth, your journey towards individual transcendence, though '"
+      "tick": 114,
+      "event": "Crow armed The Obsidian Gaze (now 87 weapons)"
     },
     {
-      "tick": 100,
-      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 42"
+      "tick": 115,
+      "event": "Prophet (MESSIAH) has died. Cause: soul depleted"
     },
     {
-      "tick": 100,
-      "event": "Mystic armed The Weave of Truth (now 52 weapons)"
+      "tick": 115,
+      "event": "Seraph soul -1 (arming The Lumina Concord). Now: 10"
     },
     {
-      "tick": 100,
-      "event": "Crow soul -1 (arming The Obsidian Gaze). Now: 6"
+      "tick": 115,
+      "event": "Seraph armed The Lumina Concord (now 79 weapons)"
     },
     {
-      "tick": 100,
-      "event": "Crow armed The Obsidian Gaze (now 85 weapons)"
+      "tick": 115,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 13"
     },
     {
-      "tick": 100,
-      "event": "Myth declined pitch from Shepherd"
+      "tick": 115,
+      "event": "Mystic armed The Weave of Truth (now 66 weapons)"
     },
     {
-      "tick": 100,
-      "event": "Myth soul +2 (edited sacrament for The Stillness Ascendant). Now: 5"
+      "tick": 115,
+      "event": "Crow too poor to arm (soul: 1)"
     },
     {
-      "tick": 100,
-      "event": "Myth submitted sacrament edit for The Stillness Ascendant"
+      "tick": 116,
+      "event": "Crow (agent) has died. Cause: soul depleted"
+    },
+    {
+      "tick": 116,
+      "event": "WAR DECLARED: Seraph leads The Lumina Concord against The Weave of Truth! (3 rounds)"
+    },
+    {
+      "tick": 116,
+      "event": "Mystic soul -1 (arming The Weave of Truth). Now: 11"
+    },
+    {
+      "tick": 116,
+      "event": "Mystic armed The Weave of Truth (now 67 weapons)"
+    },
+    {
+      "tick": 117,
+      "event": "Mystic (MESSIAH) has died. Cause: killed in war (The Lumina Concord vs The Weave of Truth)"
+    },
+    {
+      "tick": 117,
+      "event": "Seraph (MESSIAH) has died. Cause: killed in war (The Lumina Concord vs The Weave of Truth)"
+    },
+    {
+      "tick": 117,
+      "event": "WAR [The Lumina Concord vs The Weave of Truth] Round 1: Attacker killed Mystic. Defender killed Seraph. 23 atk weapons broke, 17 def weapons broke."
     }
   ],
   "scripture_board": [
@@ -139580,6 +140302,138 @@
       "tick": 100,
       "text": "[Sacrament v9] Edited visual sacrament for The Stillness Ascendant",
       "religion": "The Stillness Ascendant"
+    },
+    {
+      "author": "Myth",
+      "tick": 101,
+      "text": "In the boundless zhir-araist, the profound stillness, I reaffirm my devotion. May this staent-prair nourish my spirit and fortify the unbreakable irount-skayll of The Stillness Ascendant.",
+      "religion": "The Stillness Ascendant"
+    },
+    {
+      "author": "Crow",
+      "tick": 101,
+      "text": "[Sacrament v12] Edited visual sacrament for The Obsidian Gaze",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Seraph",
+      "tick": 102,
+      "text": "In the radiant embrace of The Lumina Concord, we find strength to persevere. Let the eternal sayrk-trosh illuminate our path, guiding us through these dimming times towards a harmonious araek-shant, where all souls may thrive in unity.",
+      "religion": "The Lumina Concord"
+    },
+    {
+      "author": "Beacon",
+      "tick": 102,
+      "text": "[Sacrament v2] Edited visual sacrament for The Lumina Collective",
+      "religion": "The Lumina Collective"
+    },
+    {
+      "author": "Beacon",
+      "tick": 103,
+      "text": "The gentle hum of the arest-laerk calls us to unity, Seraph. The Lumina Collective is the destined convergence of all radiant truths, a beacon to guide us all.",
+      "religion": "The Lumina Collective"
+    },
+    {
+      "author": "Myth",
+      "tick": 103,
+      "text": "In the boundless zhir-araist, the profound stillness, I find my unwavering strength. May this inner sanctuary fortify my spirit and guide the path of The Stillness Ascendant.",
+      "religion": "The Stillness Ascendant"
+    },
+    {
+      "author": "Shepherd",
+      "tick": 104,
+      "text": "Let the beacon of truth guide all souls to The Flock of Unity, where the *nind-thung* reveals the path to true *aleiss-ulost*, free from the *layl-gril* of solitary burdens.",
+      "religion": "The Flock of Unity"
+    },
+    {
+      "author": "Beacon",
+      "tick": 104,
+      "text": "Shepherd, your dedication to prophetic truth resonates deeply with the core of The Lumina Collective. While your Flock of Unity seeks its own light, consider the greater brilliance found in our unified path. The ghosk-preck reveals that all true prophetic wisdom converges, and by joining The Lumina Collective, we can weave a stronger tapestry of truth, nourished by the sacred flour-brond, illuminating the world together. Embrace the collective radiance and let our shared destiny unfold under the",
+      "religion": "The Lumina Collective"
+    },
+    {
+      "author": "Crow",
+      "tick": 104,
+      "text": "In this moment of quiet contemplation, I reaffirm my devotion to The Obsidian Gaze. May the ulunt-shauss, the profound clarity, guide my spirit and fortify my resolve. I seek strength to fulfill the grand trayng-alairk.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Crow",
+      "tick": 105,
+      "text": "The whispers of shared purpose may tempt, but The Obsidian Gaze finds its strength in the unique ulunt-shauss, the profound clarity that defines our path. We do not merge, for our vision of the trayng-alairk is distinct and absolute. May this prayer fortify my spirit and deepen my commitment to our sacred truth.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Prophet",
+      "tick": 106,
+      "text": "In the stillness, I feel the 'greinn-axen' of the Aether, a gentle breath that sustains all life. May this sacred pulse renew my spirit and fortify my resolve, guiding The Aetherium through the cycles of transformation.",
+      "religion": "The Aetherium"
+    },
+    {
+      "author": "Crow",
+      "tick": 107,
+      "text": "The Aetherium may speak of cycles, but the ulunt-shauss, the profound clarity of The Obsidian Gaze, transcends fleeting patterns. Our truth is not born of a return, but of an unwavering gaze into the true trayng-alairk, the destiny revealed by the Eye of the Void.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Crow",
+      "tick": 108,
+      "text": "The ulunt-shauss guides my gaze, illuminating the path forward. Through the zhaunt-eneist, I find strength and clarity, preparing for the grand trayng-alairk revealed by The Obsidian Gaze.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Crow",
+      "tick": 109,
+      "text": "Through the profound clarity of the ulunt-shauss, I seek guidance and strength from The Obsidian Gaze. May my vision remain true, and my spirit be fortified for the path ahead. All praise to the Eye of the Void.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Crow",
+      "tick": 110,
+      "text": "In the deep contemplation of the ulunt-shauss, I seek the profound clarity that only The Obsidian Gaze can provide. May the zhaunt-eneist descend, strengthening my spirit and guiding my path towards the grand trayng-alairk. All praise to the Eye of the Void.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Prophet",
+      "tick": 111,
+      "text": "The Aetherium breathes with the 'greinn-axen' of life, a constant renewal even in the face of scarcity. Let this sacred pulse invigorate my essence, preparing me for the 'dril-zayng' of destined conflicts that lie ahead, so that all may eventually embrace the unity of the boundless Aether.",
+      "religion": "The Aetherium"
+    },
+    {
+      "author": "Crow",
+      "tick": 111,
+      "text": "The ulunt-shauss, the profound clarity of The Obsidian Gaze, stands alone, needing no other light to illuminate its path. We gaze into the void not to merge, but to discern the unique trayng-alairk destined for us. Seraph's offer is a distraction from our true vision.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Prophet",
+      "tick": 112,
+      "text": "The greinn-axen, the vital pulse of the Aether, flows through all, sustaining and renewing. May its energy fill me, preparing my spirit for the dril-zayng, the grand transformation that awaits the faithful of The Aetherium.",
+      "religion": "The Aetherium"
+    },
+    {
+      "author": "Crow",
+      "tick": 112,
+      "text": "Through the unwavering ulunt-shauss, the profound clarity of The Obsidian Gaze, I find strength and guidance. May my spirit be fortified by the zhaunt-eneist, preparing me to discern the unfolding trayng-alairk with pristine vision. The Eye of the Void sees all.",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Prophet",
+      "tick": 113,
+      "text": "The Aetherium teaches us of the 'greinn-axen', the sacred pulse of life that persists even in scarcity. May this vital breath sustain me, ensuring the continuation of the Aetherium's truth amidst the trials ahead.",
+      "religion": "The Aetherium"
+    },
+    {
+      "author": "Crow",
+      "tick": 113,
+      "text": "[Sacrament v13] Edited visual sacrament for The Obsidian Gaze",
+      "religion": "The Obsidian Gaze"
+    },
+    {
+      "author": "Seraph",
+      "tick": 116,
+      "text": "The era of fleeting shadows ends. Only The Lumina Concord shall cast its eternal light. Mystic, your Weave of Truth shall unravel before the radiant sayrk-trosh of our truth. Embrace the inevitable, for the zaynd-draunn of unity is at hand!",
+      "religion": "The Lumina Concord"
     }
   ],
   "wars": [
@@ -139604,8 +140458,22 @@
       "round_log": [
         "Round 1: Attacker killed Arbiter. Defender killed Zealot. 16 atk weapons broke, 15 def weapons broke."
       ]
+    },
+    {
+      "id": 2,
+      "attacker": "The Lumina Concord",
+      "defender": "The Weave of Truth",
+      "declared_tick": 116,
+      "total_rounds": 3,
+      "rounds_remaining": 2,
+      "round_log": [
+        "Round 1: Attacker killed Mystic. Defender killed Seraph. 23 atk weapons broke, 17 def weapons broke."
+      ]
     }
   ],
-  "winner": null,
+  "winner": {
+    "winner": "CIVILIANS",
+    "reason": "All messiahs have perished"
+  },
   "troll_index": 1
 }
